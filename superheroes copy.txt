@@ -1,0 +1,48 @@
+[
+    {
+        "id":1,
+        "nombreSuperheroe":"Spiderman",
+        "nombreReal":"Peter Parker",
+        "nombreSociedad":"Vigilante",
+        "edad":25,
+        "planetaOrigen":"Tierra",
+        "debilidad":"radiactiva",
+        "poder":["Trepar paredes","Sentido aracnido", "Super fuerza", "Agilidad"],
+        "habilidadEspecial":"Redes de telaraña",
+        "alidado":["Iroman"],
+        "enemigo":["Duende Verde"],
+    },
+
+    {
+        "id":2,
+        "nombreSuperheroe":"Iroman",
+        "nombreReal":"Tony Stark",
+        "nombreSociedad":"Vigilante",
+        "edad":45,
+        "planetaOrigen":"Tierra",
+        "debilidad":"Dependiente de tecnología",
+        "poder":["Armadura blindada","volar", "lazeres"],
+        "habilidadEspecial":"Ingeniería avanzada",
+        "alidado": Spiderman,
+        "enemigo":["Mandarin"]
+
+    },
+
+    {
+        "id":3,
+        "nombreSuperheroe":"Thor",
+        "nombreReal":"Thor Odinson",
+        "nombreSociedad":"Dios del Trueno",
+        "edad":1000,
+        "planetaOrigen":"Asgard",
+        "debilidad":"Destruir su martillo",
+        "poder":["Controlar el trueno","Fuerza Sobrehumana", "Inmotal"],
+        "habilidadEspecial":"Invocacion de tormentas",
+        "alidado":["Loki"],
+        "enemigo":["Hela"]
+
+    },
+
+
+
+]

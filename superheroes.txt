@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "nombreSuperheroe": "Spiderman",
+    "nombreReal": "Peter Parker",
+    "nombreSociedad": "Vigilante",
+    "edad": 25,
+    "planetaOrigen": "Tierra",
+    "debilidad": "radiactiva",
+    "poder": ["Trepar paredes", "Sentido aracnido", "Super fuerza", "Agilidad"],
+    "habilidadEspecial": "Redes de telaraña",
+    "alidado": ["Iroman"],
+    "enemigo": ["Duende Verde"]
+  },
+  {
+    "id": 2,
+    "nombreSuperheroe": "Iroman",
+    "nombreReal": "Tony Stark",
+    "nombreSociedad": "Vigilante",
+    "edad": 45,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Dependiente de tecnología",
+    "poder": ["Armadura blindada", "volar", "lazeres"],
+    "habilidadEspecial": "Ingeniería avanzada",
+    "alidado": ["Spiderman"],
+    "enemigo": ["Mandarin"]
+  }
+]
